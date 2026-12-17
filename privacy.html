@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NewsDeck Privacy Policy</title>
+<style>
+body{margin:0;background:#0E141D;color:#F3F1EC;font:17px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:32px 22px 60px}
+h1{font-size:30px;margin:0 0 6px;background:linear-gradient(90deg,#F7A229,#E8541E);-webkit-background-clip:text;background-clip:text;color:transparent}
+h2{font-size:21px;margin:34px 0 8px;color:#F5A04A}
+a{color:#F5A04A} em{color:#A9B1BD} li{margin:4px 0} strong{color:#fff}
+</style></head><body><main>
+<h1>NewsDeck Privacy Policy</h1>
+<p><em>Last updated: 18 December 2026</em></p>
+<p>NewsDeck turns a newspaper e-paper that <strong>you</strong> upload into short study cards. This page explains what happens to your information.</p>
+<h2>What stays on your phone</h2>
+<p>Everything you create in NewsDeck is stored <strong>only on your phone</strong>:</p>
+<ul><li>the newspapers you upload (PDFs and page photos) and the cards made from them</li><li>your saved stories, collections, highlights, notes and drawings</li><li>your reading streak, timeline and time capsules</li><li>your profile (name, birthday, mobile number, email address), if you fill it in</li><li>your settings and focus-mode sessions</li></ul>
+<p>NewsDeck has no accounts and keeps no copy of this data on its server. If your phone has Android's own backup turned on, Android copies the app's small database (cards, saves, notes, streak, profile) and settings to <strong>your own Google account</strong>, so they come back on a new phone. The newspaper files themselves are not backed up. You control this in your phone's Settings → Google → Backup. If you uninstall the app without a backup, the data is gone.</p>
+<h2>What is sent to the NewsDeck server</h2>
+<p>When you upload a paper, the PDF (or the page photos) is sent over an encrypted connection to the NewsDeck server so it can be split into stories:</p>
+<ul><li>The PDF is <strong>deleted right after it has been split</strong> (within seconds). Photos are only kept in memory while they are read and are never saved.</li><li>When you scan photos, the text on them is first read <strong>on your phone</strong> (Google's on-device text recognition) and the text lines are sent with the photos, so the server needs less work.</li><li>Cards are made a few at a time as you read. If you come back to a paper later, the app may send the same PDF again (from your phone) to get the cards still missing.</li><li>The story text is sent to <strong>Google's Gemini API</strong> to write the card summaries. Google processes it under the <a href="https://ai.google.dev/gemini-api/terms">Gemini API terms</a>.</li><li>The finished cards wait in the server's memory until your phone has collected them (at most 30 minutes after your phone last asked, never more than 6 hours) and are then deleted.</li><li><strong>Shared card cache:</strong> many readers upload the same newspaper. So that each story is summarised only once, the server keeps the AI-written card text (top point, key points, topic) for <strong>48 hours</strong>, filed under a fingerprint (a one-way code) of the story's text. The story text itself, the PDF, and anything about who uploaded it are not kept. Another reader gets these cards only by uploading the same story.</li><li>The server keeps no record of who uploaded what. To stop abuse it briefly counts uploads per network address; these counts are not stored.</li></ul>
+<p>Your profile, saved stories and notes are <strong>never</strong> sent to the server.</p>
+<h2>Things NewsDeck does not do</h2>
+<ul><li>no advertising, no ad IDs, no tracking or analytics</li><li>no selling or sharing of your data</li><li>no access to your contacts, location or other apps</li></ul>
+<h2>Permissions</h2>
+<ul><li><strong>Camera / photos</strong> — only when you choose "Click a photo" to scan a paper.</li><li><strong>Do Not Disturb access</strong> (Android, optional) — only if you turn on "Silence notifications" in Focus mode. NewsDeck puts your previous setting back when focus ends.</li><li><strong>Internet</strong> — to send the paper to the server and receive the cards.</li></ul>
+<h2>Reporting a card</h2>
+<p>Cards are written by AI. If you tap <strong>Report this card</strong>, NewsDeck prepares a message with the reason you picked, your note, and that card's text and source (newspaper, date, page). It opens in your own e-mail app (or share sheet), and nothing is sent until you send it yourself. We use reports only to fix wrong or harmful cards.</p>
+<h2>Sharing</h2>
+<p>When you share a card, NewsDeck creates a picture and text and hands them to the app you choose. NewsDeck does not see or keep what you share.</p>
+<h2>Children</h2>
+<p>NewsDeck is meant for students preparing for exams and is not directed at children under 13.</p>
+<h2>Copyright</h2>
+<p>You are responsible for having the right to use the e-papers you upload (for example, your own subscription). NewsDeck only processes them for your personal study.</p>
+<h2>Contact</h2>
+<p>Questions about privacy, or a card report: write to <strong>newsdeck.help@gmail.com</strong> (also in the app under <strong>Profile → ≡ → Contact</strong>).</p>
+</main></body></html>
