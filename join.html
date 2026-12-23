@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Get NewsDeck on Google Play</title>
+<meta name="description" content="Join the NewsDeck test on Google Play in a few taps.">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0E141D;color:#F3F1EC;font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,"Nirmala UI",sans-serif}
+main{max-width:620px;margin:0 auto;padding:22px 18px 60px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px}
+.logo{width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,#F7A229,#E8541E);color:#fff;
+ display:flex;align-items:center;justify-content:center;font:900 21px Georgia,serif}
+.lang{display:flex;background:#1A2330;border:1px solid #2A3544;border-radius:30px;padding:3px}
+.lang button{border:0;background:none;color:#A9B1BD;font:700 15px inherit;font-family:inherit;padding:7px 15px;border-radius:30px;cursor:pointer}
+.lang button.on{background:linear-gradient(90deg,#F7A229,#E8541E);color:#fff}
+h1{font-size:29px;line-height:1.2;margin:26px 0 6px}
+h1 b{color:#F7A229}
+.lead{color:#C9D0DA;margin:0 0 22px}
+.tip{background:rgba(247,162,41,.12);border:1px solid rgba(247,162,41,.45);border-radius:14px;padding:12px 14px;margin:0 0 20px;font-size:16px}
+ol{list-style:none;margin:0;padding:0;counter-reset:s}
+li{counter-increment:s;position:relative;background:#151E2A;border:1px solid #243041;border-radius:16px;padding:14px 14px 14px 62px;margin:0 0 12px}
+li::before{content:counter(s);position:absolute;left:14px;top:14px;width:34px;height:34px;border-radius:50%;
+ background:#F7A229;color:#0E141D;font-weight:900;display:flex;align-items:center;justify-content:center}
+li strong{display:block;font-size:18px;color:#fff}
+li p{margin:3px 0 0;color:#B8C0CB;font-size:15.5px}
+.btn{display:block;text-align:center;margin-top:11px;padding:13px 14px;border-radius:12px;font-weight:800;font-size:17px;
+ text-decoration:none;color:#fff;background:linear-gradient(90deg,#F7A229,#E8541E)}
+.btn:active{opacity:.85}
+h2{font-size:19px;margin:30px 0 8px;color:#F5A04A}
+.help li{padding-left:14px;background:none;border:0;border-left:3px solid #2A3544;border-radius:0;margin:0 0 10px}
+.help li::before{display:none}
+footer{margin-top:30px;color:#7F8996;font-size:14px}
+a{color:#F5A04A}
+</style></head><body><main>
+<div class="top">
+ <div class="brand"><div class="logo">N</div>NewsDeck</div>
+ <div class="lang"><button id="b-en" onclick="setLang('en')">EN</button><button id="b-hi" onclick="setLang('hi')">हिं</button></div>
+</div>
+<div id="page"></div>
+</main>
+<script>
+const GROUP="https://groups.google.com/g/newsdeck_tester";
+const TEST="https://play.google.com/apps/testing/in.newsdeck.app";
+const STORE="https://play.google.com/store/apps/details?id=in.newsdeck.app";
+const T={
+en:{title:"Get the <b>new NewsDeck</b> on Google Play",
+ lead:"Auto updates, the new Home, and your saves and streak come with you. Takes about 2 minutes.",
+ tip:"<b>Use one Gmail for every step:</b> the one your Play Store uses. Open the Play Store and tap your profile picture to see it.",
+ steps:[
+  ["Sync your old NewsDeck","In the NewsDeck you have now: Settings → Sync with Google Drive → pick your Google account and wait for \"Synced\". New to NewsDeck? Skip this.",null],
+  ["Join the tester group","Tap \"Join group\" on the page that opens.",[GROUP,"Join the tester group"]],
+  ["Become a tester","Tap \"Become a tester\". It then says \"You are a tester\".",[TEST,"Become a tester"]],
+  ["Remove the old copy","Only if you installed NewsDeck from a file (APK): hold its icon → Uninstall. Play can't install over it. Your synced saves come back in step 6.",null],
+  ["Install from Play","If Play says the app isn't available, wait 10 minutes and tap again.",[STORE,"Install from Play"]],
+  ["Sync back in","Open NewsDeck → Settings → Sync with Google Drive → the same Google account. Your saves, collections, notes and streak come back.",null]],
+ helpTitle:"Seeing \"App not available\"?",
+ help:["The Play Store is using a different Gmail from the one you joined with. Switch accounts in the Play Store, or do steps 2 and 3 again with the Play Store Gmail.",
+  "You skipped \"Become a tester\" (step 3). Joining the group alone is not enough.",
+  "Play is still catching up: it can take a few minutes after step 3. Close the Play Store, wait, and try again.",
+  "The test is open in India only, on Android 7 or newer."],
+ foot:"Questions? Write to <a href=\"mailto:newsdeck.help@gmail.com\">newsdeck.help@gmail.com</a> · <a href=\"privacy.html\">Privacy policy</a>"},
+hi:{title:"Google Play पर पाएं <b>नया NewsDeck</b>",
+ lead:"अपने-आप अपडेट, नया होम, और आपके सेव और स्ट्रीक साथ आते हैं। लगभग 2 मिनट लगेंगे।",
+ tip:"<b>हर कदम पर एक ही Gmail इस्तेमाल करें:</b> वही जो आपके Play Store में है। देखने के लिए Play Store खोलें और अपनी प्रोफ़ाइल फ़ोटो पर टैप करें।",
+ steps:[
+  ["पुराने NewsDeck को सिंक करें","अभी वाले NewsDeck में: Settings → Sync with Google Drive → अपना Google खाता चुनें और \"Synced\" आने तक रुकें। NewsDeck नया है? यह कदम छोड़ दें।",null],
+  ["टेस्टर ग्रुप से जुड़ें","खुलने वाले पेज पर \"Join group\" पर टैप करें।",[GROUP,"टेस्टर ग्रुप से जुड़ें"]],
+  ["टेस्टर बनें","\"Become a tester\" पर टैप करें। फिर \"You are a tester\" दिखेगा।",[TEST,"टेस्टर बनें"]],
+  ["पुरानी कॉपी हटाएं","सिर्फ़ अगर NewsDeck फ़ाइल (APK) से इंस्टॉल किया था: आइकन दबाकर रखें → Uninstall। Play उसके ऊपर इंस्टॉल नहीं कर सकता। सिंक किए सेव कदम 6 में वापस आ जाएंगे।",null],
+  ["Play से इंस्टॉल करें","अगर Play कहे कि ऐप उपलब्ध नहीं है, तो 10 मिनट रुककर फिर टैप करें।",[STORE,"Play से इंस्टॉल करें"]],
+  ["फिर से सिंक करें","NewsDeck खोलें → Settings → Sync with Google Drive → वही Google खाता। आपके सेव, कलेक्शन, नोट्स और स्ट्रीक वापस आ जाएंगे।",null]],
+ helpTitle:"\"App not available\" दिख रहा है?",
+ help:["Play Store में कोई दूसरा Gmail है, ग्रुप से जुड़ते समय वाला नहीं। Play Store में खाता बदलें, या कदम 2 और 3 Play Store वाले Gmail से फिर करें।",
+  "आपने \"Become a tester\" (कदम 3) छोड़ दिया। सिर्फ़ ग्रुप से जुड़ना काफ़ी नहीं है।",
+  "Play को थोड़ा समय लगता है: कदम 3 के बाद कुछ मिनट। Play Store बंद करें, रुकें, फिर कोशिश करें।",
+  "टेस्ट सिर्फ़ भारत में है, Android 7 या नए फ़ोन पर।"],
+ foot:"सवाल? लिखें: <a href=\"mailto:newsdeck.help@gmail.com\">newsdeck.help@gmail.com</a> · <a href=\"privacy.html\">Privacy policy</a>"}};
+function setLang(l){
+ const t=T[l]||T.en;document.documentElement.lang=l;
+ document.getElementById("b-en").className=l==="hi"?"":"on";document.getElementById("b-hi").className=l==="hi"?"on":"";
+ let h=`<h1>${t.title}</h1><p class="lead">${t.lead}</p><div class="tip">${t.tip}</div><ol>`;
+ for(const [s,p,b] of t.steps)h+=`<li><strong>${s}</strong><p>${p}</p>${b?`<a class="btn" href="${b[0]}" target="_blank" rel="noopener">${b[1]}</a>`:""}</li>`;
+ h+=`</ol><h2>${t.helpTitle}</h2><ul class="help">`+t.help.map(x=>`<li>${x}</li>`).join("")+`</ul><footer>${t.foot}</footer>`;
+ document.getElementById("page").innerHTML=h;
+ const u=new URL(location.href);u.searchParams.set("lang",l);history.replaceState(null,"",u);
+}
+setLang(new URLSearchParams(location.search).get("lang")==="hi"?"hi":"en");
+</script></body></html>
